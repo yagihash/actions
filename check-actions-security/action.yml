@@ -72,5 +72,5 @@ runs:
         }
         run_check "${BIN_DIR}/ghalint" run
         run_check "${BIN_DIR}/ghalint" act
-        run_check "${BIN_DIR}/jactionlint" --profile correctness
+        run_check "${BIN_DIR}/jactionlint"
         exit "${status}"
