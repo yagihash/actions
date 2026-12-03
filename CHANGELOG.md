@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.3.0](https://github.com/yagihash/actions/compare/v0.2.0...v0.3.0) - 2026-12-03
+
+### check-actions-security
+- use default profile for jactionlint by @yagihash in https://github.com/yagihash/actions/pull/49
+
 ## [v0.2.0](https://github.com/yagihash/actions/compare/v0.1.0...v0.2.0) - 2026-11-28
 
 ### check-actions-security
