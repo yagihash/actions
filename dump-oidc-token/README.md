@@ -14,7 +14,7 @@ jobs:
   example:
     runs-on: ubuntu-latest
     steps:
-      - uses: yagihash/actions/dump-oidc-token@9f208d1c7c8bdccc9fb897307a18b15375ee5000 # v0.2.0
+      - uses: yagihash/actions/dump-oidc-token@9523f466327c0906d3401ad46cb5c20ff6d75ab6 # v0.3.0
         id: claims
 
       - run: echo '${{ steps.claims.outputs.claims }}'

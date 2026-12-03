@@ -32,7 +32,7 @@ ci-ok:
   runs-on: ubuntu-latest
   permissions: {}
   steps:
-    - uses: yagihash/actions/ci-ok@9f208d1c7c8bdccc9fb897307a18b15375ee5000 # v0.2.0
+    - uses: yagihash/actions/ci-ok@9523f466327c0906d3401ad46cb5c20ff6d75ab6 # v0.3.0
       with:
         needs: ${{ toJSON(needs) }}
         filter-job: changes
