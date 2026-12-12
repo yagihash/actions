@@ -40,7 +40,7 @@ runs:
         BIN_DIR: ${{ runner.temp }}/check-actions-security
       run: |
         # renovate: datasource=github-releases depName=jdx/jactionlint
-        version=v2.6.0
+        version=v2.7.0
         case "${RUNNER_ARCH}" in
           X64) arch=amd64 ;;
           ARM64) arch=arm64 ;;
