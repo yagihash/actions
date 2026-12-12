@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.1](https://github.com/yagihash/actions/compare/v0.3.0...v0.3.1) - 2026-12-12
+
+### Other changes
+- feat(tagpr): request a review from yagihash after the release PR by @yagihash in https://github.com/yagihash/actions/pull/51
+- ci: list uncategorized changes under Other changes by @yagihash in https://github.com/yagihash/actions/pull/53
+
 ## [v0.3.0](https://github.com/yagihash/actions/compare/v0.2.0...v0.3.0) - 2026-12-03
 
 ### check-actions-security
