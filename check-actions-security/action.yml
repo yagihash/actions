@@ -1,5 +1,5 @@
 name: Check Actions Security
-description: Run ghalint and jactionlint on the workflows and actions of the repository
+description: Run ghalint and arbitre on the workflows and actions of the repository
 inputs:
   token:
     description: >-
@@ -33,14 +33,14 @@ runs:
         tar xzf "${asset}" ghalint
         rm "${asset}"
 
-    - name: Install jactionlint
+    - name: Install arbitre
       shell: bash
       env:
         GH_TOKEN: ${{ inputs.token }}
         BIN_DIR: ${{ runner.temp }}/check-actions-security
       run: |
-        # renovate: datasource=github-releases depName=jdx/jactionlint
-        version=v2.6.0
+        # renovate: datasource=github-releases depName=jdx/arbitre
+        version=v3.1.0
         case "${RUNNER_ARCH}" in
           X64) arch=amd64 ;;
           ARM64) arch=arm64 ;;
@@ -49,12 +49,12 @@ runs:
         [ "${RUNNER_OS}" = "Linux" ] || { echo "::error::unsupported runner OS: ${RUNNER_OS}"; exit 1; }
         mkdir -p "${BIN_DIR}"
         cd "${BIN_DIR}" || exit 1
-        asset="jactionlint_${version#v}_linux_${arch}.tar.gz"
-        gh release download -R jdx/jactionlint "${version}" -p "${asset}"
+        asset="arbitre_${version#v}_linux_${arch}.tar.gz"
+        gh release download -R jdx/arbitre "${version}" -p "${asset}"
         gh attestation verify "${asset}" \
-          -R jdx/jactionlint \
-          --signer-workflow jdx/jactionlint/.github/workflows/release.yaml
-        tar xzf "${asset}" jactionlint
+          -R jdx/arbitre \
+          --signer-workflow jdx/arbitre/.github/workflows/release-v3.yaml
+        tar xzf "${asset}" arbitre
         rm "${asset}"
 
     # Run every check even when an earlier one fails, so that one run shows all the findings.
@@ -72,5 +72,5 @@ runs:
         }
         run_check "${BIN_DIR}/ghalint" run
         run_check "${BIN_DIR}/ghalint" act
-        run_check "${BIN_DIR}/jactionlint"
+        run_check "${BIN_DIR}/arbitre"
         exit "${status}"
