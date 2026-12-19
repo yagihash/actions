@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.4.0](https://github.com/yagihash/actions/compare/v0.3.0...v0.4.0) - 2026-12-19
+
+### check-actions-security
+- chore(deps): update dependency jdx/jactionlint to v2.7.1 by @renovate[bot] in https://github.com/yagihash/actions/pull/55
+- feat(check-actions-security): replace jactionlint with arbitre v3.1.0 by @yagihash in https://github.com/yagihash/actions/pull/54
+### Dependencies
+- chore(deps): update github actions by @renovate[bot] in https://github.com/yagihash/actions/pull/56
+### Other changes
+- feat(tagpr): request a review from yagihash after the release PR by @yagihash in https://github.com/yagihash/actions/pull/51
+- ci: list uncategorized changes under Other changes by @yagihash in https://github.com/yagihash/actions/pull/53
+
 ## [v0.3.0](https://github.com/yagihash/actions/compare/v0.2.0...v0.3.0) - 2026-12-03
 
 ### check-actions-security
