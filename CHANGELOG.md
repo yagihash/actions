@@ -1,5 +1,15 @@
 # Changelog
 
+## [v0.4.1](https://github.com/yagihash/actions/compare/v0.4.0...v0.4.1) - 2026-12-26
+
+### Dependencies
+- chore(deps): update yagihash/actions action to v0.4.0 by @renovate[bot] in https://github.com/yagihash/actions/pull/58
+- chore(deps): update dependency suzuki-shunsuke/pinact to v4.1.1 by @renovate[bot] in https://github.com/yagihash/actions/pull/62
+- chore(deps): update songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yagihash/actions/pull/64
+### Other changes
+- Remove cicd-sensor/cicd-sensor-action by @yagihash in https://github.com/yagihash/actions/pull/60
+- chore(renovate): drop the custom manager now in the shared preset by @yagihash in https://github.com/yagihash/actions/pull/61
+
 ## [v0.4.0](https://github.com/yagihash/actions/compare/v0.3.0...v0.4.0) - 2026-12-19
 
 ### check-actions-security
