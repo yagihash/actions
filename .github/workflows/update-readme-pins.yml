@@ -97,6 +97,7 @@ jobs:
           head: ${{ steps.meta.outputs.branch }}
           title: "Update pinned action references in READMEs (${{ steps.meta.outputs.version }})"
           body: "Automated update of pinned action references in per-action READMEs after a new release."
+          reviewers: yagihash
 
       # Runs only after the new PR exists, so a failure above never leaves us with no PR at all.
       - name: Close superseded pull requests
