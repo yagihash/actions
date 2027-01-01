@@ -28,7 +28,7 @@ jobs:
           scope: ${{ github.repository }}
           policy: writer
 
-      - uses: yagihash/actions/signed-commit@9f208d1c7c8bdccc9fb897307a18b15375ee5000 # v0.2.0
+      - uses: yagihash/actions/signed-commit@7922d919f18c5f182b703fcca20363fef3b2f9dd # v0.4.1
         id: commit
         with:
           token: ${{ steps.token.outputs.token }}
