@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.4.2](https://github.com/yagihash/actions/compare/v0.4.1...v0.4.2) - 2027-01-01
+
+### Other changes
+- ci: close superseded README pin PRs and request review by @yagihash in https://github.com/yagihash/actions/pull/66
+
 ## [v0.4.1](https://github.com/yagihash/actions/compare/v0.4.0...v0.4.1) - 2027-01-01
 
 ### Dependencies
