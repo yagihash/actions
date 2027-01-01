@@ -90,9 +90,29 @@ jobs:
 
       - name: Open pull request
         if: steps.diff.outputs.changed == 'true'
+        id: pr
         uses: ./create-pull-request
         with:
           token: ${{ steps.token.outputs.token }}
           head: ${{ steps.meta.outputs.branch }}
           title: "Update pinned action references in READMEs (${{ steps.meta.outputs.version }})"
           body: "Automated update of pinned action references in per-action READMEs after a new release."
+
+      # Runs only after the new PR exists, so a failure above never leaves us with no PR at all.
+      - name: Close superseded pull requests
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+          REPO: ${{ github.repository }}
+          CURRENT: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          superseded=$(gh pr list -R "$REPO" --state open --base main --limit 100 \
+            --json number,headRefName,isCrossRepository \
+            | jq -r --argjson current "$CURRENT" '.[]
+                | select(.isCrossRepository | not)
+                | select(.headRefName | test("^update-readme-pins-[0-9a-f]{7}$"))
+                | select(.number < $current)
+                | .number')
+          for number in $superseded; do
+            gh pr close "$number" -R "$REPO" --delete-branch --comment "Superseded by #${CURRENT}."
+          done
