@@ -33,7 +33,7 @@ jobs:
       - name: Install pinact
         run: |
           # renovate: datasource=github-releases depName=suzuki-shunsuke/pinact
-          version=v4.1.1
+          version=v5.0.2
           gh release download -R suzuki-shunsuke/pinact "${version}" -p "pinact_linux_amd64.tar.gz"
           gh attestation verify "pinact_linux_amd64.tar.gz" \
             -R suzuki-shunsuke/pinact \
