@@ -32,5 +32,5 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: yagihash/actions/check-actions-security@9f208d1c7c8bdccc9fb897307a18b15375ee5000 # v0.2.0
+      - uses: yagihash/actions/check-actions-security@a4bd571d6de0056994acc9650996325601b047a7 # v0.4.2
 ```
