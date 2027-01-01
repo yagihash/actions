@@ -102,6 +102,7 @@ jobs:
       # Runs only after the new PR exists, so a failure above never leaves us with no PR at all.
       - name: Close superseded pull requests
         if: steps.diff.outputs.changed == 'true'
+        shell: bash # enables pipefail, so a failing gh is not hidden by the pipe
         env:
           GH_TOKEN: ${{ steps.token.outputs.token }}
           REPO: ${{ github.repository }}
