@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.4.3](https://github.com/yagihash/actions/compare/v0.4.2...v0.4.3) - 2027-01-01
+
+### Dependencies
+- chore(deps): update yagihash/actions action to v0.4.2 by @renovate[bot] in https://github.com/yagihash/actions/pull/71
+### Other changes
+- Update pinned action references in READMEs (v0.4.2) by @yagihash-ghmint[bot] in https://github.com/yagihash/actions/pull/68
+
 ## [v0.4.2](https://github.com/yagihash/actions/compare/v0.4.1...v0.4.2) - 2027-01-01
 
 ### Other changes
