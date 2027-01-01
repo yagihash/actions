@@ -9,7 +9,7 @@ concurrency:
 
 jobs:
   label:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PUMI_SMALL_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     # Skip the update-readme-pins.yml bot PR: it always touches every
     # action's README.md in one PR, so path-based labeling would tag it
